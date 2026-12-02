@@ -1,0 +1,7 @@
+{
+  "name": "Custom Badges (Beta)",
+  "description": "Made by S1paQ. Eigene Profil-Badges mit eigenem Bild (Galerie, Datei oder Link) für dich und andere. Verwalten in den Plugin-Einstellungen, schnell vergeben mit 🏅-Reaktion oder /badges.",
+  "authors": [{ "name": "S1paQ", "id": "0" }],
+  "main": "index.js",
+  "hash": "1"
+}
